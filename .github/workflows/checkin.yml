@@ -3,11 +3,7 @@ name: Daily Checkin
 # 触发条件
 on:
   schedule:
-    # 定时运行：北京时间每天 09:33（UTC 01:33）
-    #
-    # 注意：GitHub 托管 runner 的 schedule 事件是排队制，实测本项目历史运行延迟
-    # 通过 API 触发 workflow_dispatch。
-    - cron: '05 0 * * *'   # 北京时间 08:05
+    - cron: '05 11 * * *'   # 北京时间 19:05
   workflow_dispatch:
     # 支持在 GitHub 界面手动点击 "Run workflow" 触发执行
 
