@@ -3,7 +3,7 @@ name: Daily Checkin
 # 触发条件
 on:
   schedule:
-    - cron: '05 11 * * *'   # 北京时间 19:05
+    - cron: '05 16 * * *'   
   workflow_dispatch:
     # 支持在 GitHub 界面手动点击 "Run workflow" 触发执行
 
